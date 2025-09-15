@@ -1,0 +1,31 @@
+#include <stdio.h>
+int main ()
+{
+
+    int n ;
+    printf("enter your number :");
+    scanf("%d",&n);
+    int nst =1 ;
+    int x =1  ;
+     for (int i =1; i<=n;i++)
+     {
+        
+        for (int l=n ; l>=i;l--)
+        {
+            printf (" ");
+        }
+            for(int k =1 ;k<=nst;k++)
+            {
+            printf("%d",x);
+            x=x+1;}
+            x-=2;
+            for(int v=1;v<i;v++)
+            v=v-1;
+            printf("%d",x);
+        
+
+        nst = nst+2 ;
+        printf("\n");
+     }
+    return 0;
+}
